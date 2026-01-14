@@ -9,15 +9,21 @@ class Pesanan extends Model
 {
     use HasFactory;
 
-    // NAMA TABEL (AMAN BIAR GA ERROR)
     protected $table = 'pesanans';
 
-    // FIELD YANG BOLEH DI-INSERT
     protected $fillable = [
+        'menu_id',
         'nama_menu',
         'qty',
         'harga',
-        'total'
+        'total',
+        'status',
+        'metode_pembayaran'
     ];
-}
 
+    // RELASI KE MENU
+    public function menu()
+    {
+        return $this->belongsTo(Menu::class);
+    }
+}

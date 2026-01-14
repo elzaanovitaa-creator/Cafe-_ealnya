@@ -5,6 +5,7 @@ use App\Http\Controllers\MenuController;
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\PesananController;
 use App\Http\Controllers\AdminController;
+use App\Http\Controllers\CheckoutController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -13,7 +14,7 @@ use Illuminate\Support\Facades\Auth;
 | LOGIN
 |--------------------------------------------------------------------------
 */
-Route::get('/login', function () {
+Route::get('/', function () {
     return view('auth.login');
 })->name('login');
 
@@ -54,7 +55,7 @@ Route::middleware('auth')->group(function () {
 
 /*
 |--------------------------------------------------------------------------
-| CUSTOMER (TANPA LOGIN)
+| CUSTOMER
 |--------------------------------------------------------------------------
 */
 Route::get('/customer', [CustomerController::class, 'index'])->name('customer');
@@ -66,8 +67,11 @@ Route::post('/pesanan/clear', [PesananController::class, 'clear'])->name('pesana
 
 /*
 |--------------------------------------------------------------------------
-| CHECKOUT
+| CHECKOUT (ECOMMERCE STYLE)
 |--------------------------------------------------------------------------
 */
-Route::get('/checkout', [PesananController::class, 'checkout'])->name('checkout');
-Route::post('/checkout', [PesananController::class, 'prosesCheckout'])->name('checkout.proses');
+Route::get('/checkout', [CheckoutController::class, 'index'])->name('checkout.index');
+Route::get('/checkout/metode', [CheckoutController::class, 'metode'])->name('checkout.metode');
+Route::post('/checkout/metode', [CheckoutController::class, 'simpanMetode'])->name('checkout.metode.simpan');
+Route::get('/checkout/pembayaran', [CheckoutController::class, 'pembayaran'])->name('checkout.pembayaran');
+Route::post('/checkout/proses', [CheckoutController::class, 'proses'])->name('checkout.proses');

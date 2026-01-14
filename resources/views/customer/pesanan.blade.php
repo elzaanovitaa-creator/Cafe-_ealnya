@@ -95,7 +95,7 @@
 
                 <div style="display:flex; gap:10px;">
                     <a class="btn btn-dark" href="{{ route('customer') }}">Kembali</a>
-                    <a class="btn btn-primary" href="{{ route('checkout') }}">Checkout</a>
+                    <a class="btn btn-primary" href="{{ route('checkout.index') }}">Checkout</a>
                 </div>
             </div>
         @endif

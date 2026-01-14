@@ -15,7 +15,7 @@
         }
         .wrap{max-width:900px;margin:0 auto;}
         .card{background:rgba(255,255,255,.93);border-radius:16px;padding:16px;box-shadow:0 18px 45px rgba(0,0,0,.18);}
-        h1{margin:0 0 12px;color:var(--pink-4);}
+         h1{margin:0 0 12px;color:var(--pink-4);}
         .btn{border:none;cursor:pointer;padding:10px 14px;border-radius:12px;font-weight:900;text-decoration:none;display:inline-block;}
         .btn-primary{background:linear-gradient(135deg,var(--pink-3),var(--pink-4));color:#fff;}
         .btn-dark{background:#333;color:#fff;}

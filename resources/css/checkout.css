@@ -1,0 +1,114 @@
+/* Background + layout */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("/img/bg-cafe.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.page-wrap {
+  min-height: 100vh;
+  padding: 60px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.card {
+  width: min(920px, 95vw);
+  background: rgba(255,255,255,0.92);
+  border-radius: 14px;
+  padding: 22px 22px 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  backdrop-filter: blur(4px);
+}
+
+.title {
+  margin: 0 0 14px;
+  color: #b3125a;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.table th {
+  background: #f6d6e4;
+  color: #5c1b35;
+  text-align: left;
+  padding: 12px 10px;
+  font-weight: 700;
+  border-bottom: 1px solid #e9b8cf;
+}
+
+.table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #f0d1de;
+}
+
+.table tr:last-child td { border-bottom: none; }
+
+.right { text-align: right; }
+.center { text-align: center; }
+
+/* Totals + actions */
+.bar {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.total {
+  font-weight: 800;
+  color: #b3125a;
+  font-size: 18px;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-dark { background: #2d2d2d; color: white; }
+.btn-pink { background: #c2185b; color: white; }
+.btn-outline {
+  background: transparent;
+  border: 2px solid #c2185b;
+  color: #c2185b;
+}
+
+.btn:hover { opacity: 0.92; }
+
+/* Radio list */
+.radio-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #f0d1de;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.muted { color: #6b6b6b; font-size: 14px; }
